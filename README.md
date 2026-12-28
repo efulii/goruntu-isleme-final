@@ -43,4 +43,4 @@ jupyter lab
 | `figures/` | Mikroskop görüntüsü içermeyen grafikler |
 
 ## Çalıştırma kaydı
-Buradaki sonuçlar 4 çekirdekli işlemcide (GPU yok) üretilmiştir. Defter yüklemeden önce bir kez baştan sona denenmiştir; commit sırası, ölçütlerin ilk görülme anını değil, kilitli dosyaların sırasını gösterir. Kod yazımı, eğitim ve analizlerin çalıştırılması Claude (Anthropic) ile yapılmıştır.
+Buradaki sonuçlar 4 çekirdekli işlemcide (GPU yok) üretilmiştir. Defter yüklemeden önce bir kez baştan sona denenmiştir; commit sırası, ölçütlerin ilk görülme anını değil, kilitli dosyaların sırasını gösterir. Kod yazımı Claude (Anthropic) ile yapılmıştır.
