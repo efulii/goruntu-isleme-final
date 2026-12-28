@@ -1,0 +1,7 @@
+sequence,block_1,block_2,n_1,n_2,shared,shared_pct_of_1
+01,test,dev,23,27,22,95.652174
+01,test,val,23,24,22,95.652174
+01,val,dev,24,27,24,100
+02,test,dev,32,41,21,65.625
+02,test,val,32,29,22,68.75
+02,val,dev,29,41,26,89.655172

@@ -1,0 +1,962 @@
+{
+  "student_id_last5": "29059",
+  "seed": 31085,
+  "blocks": {
+    "test": [
+      0,
+      16
+    ],
+    "val": [
+      22,
+      37
+    ],
+    "dev": [
+      43,
+      91
+    ],
+    "buffer": [
+      [
+        17,
+        21
+      ],
+      [
+        38,
+        42
+      ]
+    ]
+  },
+  "method_A": {
+    "clahe_clip": 1.0,
+    "clahe_tile": 8,
+    "gauss_k": 5,
+    "threshold": "Otsu (kare başına)",
+    "variants": {
+      "A_vize": {
+        "gamma": 1.0,
+        "sharpen": true
+      },
+      "A_keskinlestirmesiz": {
+        "gamma": 1.0,
+        "sharpen": false
+      },
+      "A_gamma": {
+        "gamma": 0.5,
+        "sharpen": false
+      }
+    },
+    "selected": "A_gamma"
+  },
+  "method_B": {
+    "seed": 31085,
+    "pilot": false,
+    "train": [
+      [
+        "01",
+        43
+      ],
+      [
+        "01",
+        44
+      ],
+      [
+        "01",
+        45
+      ],
+      [
+        "01",
+        46
+      ],
+      [
+        "01",
+        47
+      ],
+      [
+        "01",
+        48
+      ],
+      [
+        "01",
+        49
+      ],
+      [
+        "01",
+        50
+      ],
+      [
+        "01",
+        51
+      ],
+      [
+        "01",
+        52
+      ],
+      [
+        "01",
+        53
+      ],
+      [
+        "01",
+        54
+      ],
+      [
+        "01",
+        55
+      ],
+      [
+        "01",
+        56
+      ],
+      [
+        "01",
+        57
+      ],
+      [
+        "01",
+        58
+      ],
+      [
+        "01",
+        59
+      ],
+      [
+        "01",
+        60
+      ],
+      [
+        "01",
+        61
+      ],
+      [
+        "01",
+        62
+      ],
+      [
+        "01",
+        63
+      ],
+      [
+        "01",
+        64
+      ],
+      [
+        "01",
+        65
+      ],
+      [
+        "01",
+        66
+      ],
+      [
+        "01",
+        67
+      ],
+      [
+        "01",
+        68
+      ],
+      [
+        "01",
+        69
+      ],
+      [
+        "01",
+        70
+      ],
+      [
+        "01",
+        71
+      ],
+      [
+        "01",
+        72
+      ],
+      [
+        "01",
+        73
+      ],
+      [
+        "01",
+        74
+      ],
+      [
+        "01",
+        75
+      ],
+      [
+        "01",
+        76
+      ],
+      [
+        "01",
+        77
+      ],
+      [
+        "01",
+        78
+      ],
+      [
+        "01",
+        79
+      ],
+      [
+        "01",
+        80
+      ],
+      [
+        "01",
+        81
+      ],
+      [
+        "01",
+        82
+      ],
+      [
+        "01",
+        83
+      ],
+      [
+        "01",
+        84
+      ],
+      [
+        "01",
+        85
+      ],
+      [
+        "01",
+        86
+      ],
+      [
+        "01",
+        87
+      ],
+      [
+        "01",
+        88
+      ],
+      [
+        "01",
+        89
+      ],
+      [
+        "01",
+        90
+      ],
+      [
+        "01",
+        91
+      ],
+      [
+        "02",
+        43
+      ],
+      [
+        "02",
+        44
+      ],
+      [
+        "02",
+        45
+      ],
+      [
+        "02",
+        46
+      ],
+      [
+        "02",
+        47
+      ],
+      [
+        "02",
+        48
+      ],
+      [
+        "02",
+        49
+      ],
+      [
+        "02",
+        50
+      ],
+      [
+        "02",
+        51
+      ],
+      [
+        "02",
+        52
+      ],
+      [
+        "02",
+        53
+      ],
+      [
+        "02",
+        54
+      ],
+      [
+        "02",
+        55
+      ],
+      [
+        "02",
+        56
+      ],
+      [
+        "02",
+        57
+      ],
+      [
+        "02",
+        58
+      ],
+      [
+        "02",
+        59
+      ],
+      [
+        "02",
+        60
+      ],
+      [
+        "02",
+        61
+      ],
+      [
+        "02",
+        62
+      ],
+      [
+        "02",
+        63
+      ],
+      [
+        "02",
+        64
+      ],
+      [
+        "02",
+        65
+      ],
+      [
+        "02",
+        66
+      ],
+      [
+        "02",
+        67
+      ],
+      [
+        "02",
+        68
+      ],
+      [
+        "02",
+        69
+      ],
+      [
+        "02",
+        70
+      ],
+      [
+        "02",
+        71
+      ],
+      [
+        "02",
+        72
+      ],
+      [
+        "02",
+        73
+      ],
+      [
+        "02",
+        74
+      ],
+      [
+        "02",
+        75
+      ],
+      [
+        "02",
+        76
+      ],
+      [
+        "02",
+        77
+      ],
+      [
+        "02",
+        78
+      ],
+      [
+        "02",
+        79
+      ],
+      [
+        "02",
+        80
+      ],
+      [
+        "02",
+        81
+      ],
+      [
+        "02",
+        82
+      ],
+      [
+        "02",
+        83
+      ],
+      [
+        "02",
+        84
+      ],
+      [
+        "02",
+        85
+      ],
+      [
+        "02",
+        86
+      ],
+      [
+        "02",
+        87
+      ],
+      [
+        "02",
+        88
+      ],
+      [
+        "02",
+        89
+      ],
+      [
+        "02",
+        90
+      ],
+      [
+        "02",
+        91
+      ]
+    ],
+    "val": [
+      [
+        "01",
+        22
+      ],
+      [
+        "01",
+        23
+      ],
+      [
+        "01",
+        24
+      ],
+      [
+        "01",
+        25
+      ],
+      [
+        "01",
+        26
+      ],
+      [
+        "01",
+        27
+      ],
+      [
+        "01",
+        28
+      ],
+      [
+        "01",
+        29
+      ],
+      [
+        "01",
+        30
+      ],
+      [
+        "01",
+        31
+      ],
+      [
+        "01",
+        32
+      ],
+      [
+        "01",
+        33
+      ],
+      [
+        "01",
+        34
+      ],
+      [
+        "01",
+        35
+      ],
+      [
+        "01",
+        36
+      ],
+      [
+        "01",
+        37
+      ],
+      [
+        "02",
+        22
+      ],
+      [
+        "02",
+        23
+      ],
+      [
+        "02",
+        24
+      ],
+      [
+        "02",
+        25
+      ],
+      [
+        "02",
+        26
+      ],
+      [
+        "02",
+        27
+      ],
+      [
+        "02",
+        28
+      ],
+      [
+        "02",
+        29
+      ],
+      [
+        "02",
+        30
+      ],
+      [
+        "02",
+        31
+      ],
+      [
+        "02",
+        32
+      ],
+      [
+        "02",
+        33
+      ],
+      [
+        "02",
+        34
+      ],
+      [
+        "02",
+        35
+      ],
+      [
+        "02",
+        36
+      ],
+      [
+        "02",
+        37
+      ]
+    ],
+    "patch": 256,
+    "batch": 8,
+    "max_epochs": 30,
+    "patience": 5,
+    "lr": 0.001,
+    "threshold": 0.5,
+    "lo": 0,
+    "hi": 255,
+    "torch": "2.16.0+cu132",
+    "device": "cpu",
+    "best_epoch": 6,
+    "val_dice": 0.953209025215598,
+    "reference": "ST",
+    "seconds": 1900.26
+  },
+  "postprocess": {
+    "steps": "close → fill → open → küçük bileşen silme → EDT+watershed → küçük parça silme",
+    "grid": [
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 50
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 200
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 500
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "md27_s4",
+        "min_area": 50
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "md27_s4",
+        "min_area": 200
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "md27_s4",
+        "min_area": 500
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "md20_s2",
+        "min_area": 50
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "md20_s2",
+        "min_area": 200
+      },
+      {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "md20_s2",
+        "min_area": 500
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "yok",
+        "min_area": 50
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "yok",
+        "min_area": 200
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "yok",
+        "min_area": 500
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 50
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 200
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 500
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "md20_s2",
+        "min_area": 50
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "md20_s2",
+        "min_area": 200
+      },
+      {
+        "close_k": 0,
+        "open_k": 7,
+        "ws": "md20_s2",
+        "min_area": 500
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 50
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 200
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 500
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "md27_s4",
+        "min_area": 50
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "md27_s4",
+        "min_area": 200
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "md27_s4",
+        "min_area": 500
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "md20_s2",
+        "min_area": 50
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "md20_s2",
+        "min_area": 200
+      },
+      {
+        "close_k": 9,
+        "open_k": 0,
+        "ws": "md20_s2",
+        "min_area": 500
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "yok",
+        "min_area": 50
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "yok",
+        "min_area": 200
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "yok",
+        "min_area": 500
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 50
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 200
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 500
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md20_s2",
+        "min_area": 50
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md20_s2",
+        "min_area": 200
+      },
+      {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md20_s2",
+        "min_area": 500
+      }
+    ],
+    "rule": "doğrulamada nesne F1 (IoU ≥ 0,50, ST) en büyük → TRA sayım MAE en küçük → daha az işlem → küçük min_area",
+    "midterm": {
+      "close_k": 0,
+      "open_k": 0,
+      "ws": "md27_s4",
+      "min_area": 50
+    },
+    "selected": {
+      "A": {
+        "close_k": 0,
+        "open_k": 0,
+        "ws": "yok",
+        "min_area": 500
+      },
+      "B": {
+        "close_k": 9,
+        "open_k": 7,
+        "ws": "md27_s4",
+        "min_area": 500
+      }
+    },
+    "watershed": {
+      "yok": null,
+      "md27_s4": {
+        "min_distance": 27,
+        "sigma": 4
+      },
+      "md20_s2": {
+        "min_distance": 20,
+        "sigma": 2
+      }
+    },
+    "connectivity": 8
+  },
+  "border_rule": "Kare sınırına değen nesneler sayıma ve piksel ölçütlerine katılır; şekilleri kesik olduğu için öznitelik analizine ve sınıflandırmaya katılmaz. Kural A ve B için aynıdır.",
+  "features": {
+    "intensity_range": [
+      0.0,
+      255.0
+    ],
+    "entropy_bins": 256,
+    "glcm": {
+      "L": 32,
+      "d": 1,
+      "angles": [
+        0,
+        45,
+        90,
+        135
+      ],
+      "symmetric": true
+    },
+    "glcm_recommendation": {
+      "L": 32,
+      "d": 1
+    },
+    "perimeter": "skimage regionprops.perimeter",
+    "zero_division": "NA",
+    "skew_kurtosis": "bias=False, fisher=True",
+    "D15": "çekirdek içi min-maks, L=32, d=1"
+  },
+  "preprocessing": {
+    "minmaks": "kare min-maks [0,1]",
+    "clahe": {
+      "clipLimit": 2.0,
+      "tileGridSize": [
+        8,
+        8
+      ]
+    }
+  },
+  "D11": {
+    "A": {
+      "feature": "homojenlik",
+      "threshold": 0.516063873281626,
+      "high_class": 1
+    },
+    "B": {
+      "feature": "farklilik",
+      "threshold": 1.2392590598405908,
+      "high_class": 0
+    }
+  },
+  "D12": {
+    "A": {
+      "selected": "D09",
+      "validation_balanced_accuracy": {
+        "D08": 1.0,
+        "D09": 1.0,
+        "D10": 0.96875
+      }
+    },
+    "B": {
+      "selected": "D10",
+      "validation_balanced_accuracy": {
+        "D08": 1.0,
+        "D09": 1.0,
+        "D10": 1.0
+      }
+    }
+  },
+  "dims": {
+    "A-D01": 8,
+    "A-D02": 8,
+    "A-D03": 8,
+    "A-D04": 16,
+    "A-D05": 16,
+    "A-D06": 16,
+    "A-D07": 24,
+    "A-D08": 10,
+    "A-D09": 5,
+    "A-D10": 3,
+    "A-D11": 1,
+    "A-D12": 5,
+    "A-D13": 71,
+    "A-D14": 10,
+    "A-D15": 16,
+    "A-D16": 16,
+    "A-D07_minmaks": 24,
+    "A-D07_clahe": 24,
+    "B-D01": 8,
+    "B-D02": 8,
+    "B-D03": 8,
+    "B-D04": 16,
+    "B-D05": 16,
+    "B-D06": 16,
+    "B-D07": 24,
+    "B-D08": 10,
+    "B-D09": 5,
+    "B-D10": 3,
+    "B-D11": 1,
+    "B-D12": 3,
+    "B-D13": 71,
+    "B-D14": 10,
+    "B-D15": 16,
+    "B-D16": 16,
+    "B-D07_minmaks": 24,
+    "B-D07_clahe": 24
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "opencv": "5.1.0",
+    "scikit-image": "0.26.0",
+    "matplotlib": "3.11.2",
+    "tifffile": "2026.12.12",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "cpu_count": 4
+  }
+}

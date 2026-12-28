@@ -1,0 +1,13 @@
+# Ham görüntü, maske ve bunları içeren çıktılar GitHub'a yüklenmez
+data/
+data.zip
+Fluo-N2DH-GOWT1*
+unet_final/
+final/
+pilot/
+labels_private/
+figures_private/
+*.zip
+*.pth
+.ipynb_checkpoints/
+__pycache__/
