@@ -1,0 +1,11 @@
+method,type,observed,sequence,frame,reference,y,x
+A,merged,0,,,,,
+A,fragmented,0,,,,,
+A,extra,1,02,0.0,ST,7.0,746.0
+A,missed,1,01,0.0,ST,817.0,706.0
+A,class,1,01,0.0,ST,537.0,514.0
+B,merged,0,,,,,
+B,fragmented,0,,,,,
+B,extra,1,01,13.0,ST,324.0,7.0
+B,missed,1,01,0.0,ST,817.0,706.0
+B,class,1,01,13.0,ST,711.0,889.0

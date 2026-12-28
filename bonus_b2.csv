@@ -1,0 +1,3 @@
+method,all_n,all_BA,all_F1,common_n0,common_n1,common_accuracy,common_balanced_accuracy,common_f1,both_correct,only_A,only_B,both_wrong,dropped_border
+A,585,0.66903852,0.72937771,2,19,0.76190476,0.86842105,0.84848485,14,2,0,5,0
+B,736,0.61304721,0.62760417,2,19,0.66666667,0.81578947,0.77419355,14,2,0,5,0
